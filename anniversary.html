@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Anniversary ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#090909;
+color:white;
+overflow-x:hidden;
+}
+
+section{
+padding:90px 10%;
+}
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+position:relative;
+
+overflow:hidden;
+
+background:
+linear-gradient(135deg,#ff4b91,#7c3aed);
+
+}
+
+.hero h1{
+
+font-size:65px;
+
+margin-bottom:20px;
+
+text-shadow:0 0 20px rgba(255,255,255,.4);
+
+animation:fadeDown 1s;
+
+}
+
+.hero p{
+
+font-size:22px;
+
+max-width:700px;
+
+animation:fadeUp 1.5s;
+
+}
+
+.btn{
+
+margin-top:40px;
+
+padding:16px 45px;
+
+border:none;
+
+border-radius:50px;
+
+background:white;
+
+color:#ff2f75;
+
+font-size:20px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:.4s;
+
+}
+
+.btn:hover{
+
+transform:scale(1.08);
+
+box-shadow:0 0 25px white;
+
+}
+
+@keyframes fadeDown{
+
+from{
+
+opacity:0;
+
+transform:translateY(-70px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(70px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+.hearts{
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+top:0;
+
+left:0;
+
+overflow:hidden;
+
+pointer-events:none;
+
+}
+
+.heart{
+
+position:absolute;
+
+color:#fff;
+
+font-size:24px;
+
+animation:float 8s linear infinite;
+
+opacity:.8;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(100vh) rotate(0deg);
+
+opacity:0;
+
+}
+
+10%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh) rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+.scroll{
+
+position:absolute;
+
+bottom:20px;
+
+font-size:18px;
+
+animation:bounce 2s infinite;
+
+}
+
+@keyframes bounce{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(10px);
+
+}
+
+}
+
+.title{
+
+font-size:42px;
+
+text-align:center;
+
+margin-bottom:50px;
+
+}
+
+.gallery{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:25px;
+
+}
+
+.photo{
+
+height:300px;
+
+border-radius:20px;
+
+overflow:hidden;
+
+box-shadow:0 15px 30px rgba(0,0,0,.4);
+
+transition:.5s;
+
+}
+
+.photo img{
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+transition:.5s;
+
+}
+
+.photo:hover{
+
+transform:translateY(-12px);
+
+}
+
+.photo:hover img{
+
+transform:scale(1.1);
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<section class="hero">
+
+<h1 id="typing"></h1>
+
+<p>
+
+Every moment with you becomes a beautiful memory.
+Thank you for making life magical.
+Happy Anniversary ❤️
+
+</p>
+
+<button class="btn" onclick="document.getElementById('gallery').scrollIntoView({behavior:'smooth'})">
+
+Our Memories 📸
+
+</button>
+
+<div class="scroll">
+
+⬇ Scroll Down ⬇
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+<h2 class="title">
+
+📸 Our Beautiful Memories
+
+</h2>
+
+<div class="gallery">
+
+<div class="photo">
+
+<img src="https://plus.unsplash.com/premium_photo-1682097238346-3f2a677ccfe6?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+
+</div>
+
+<div class="photo">
+
+<img src="https://images.news18.com/ibnlive/uploads/2022/01/army-day-164217885616x9.jpg?impolicy=website&width=400&height=225">
+
+</div>
+
+<div class="photo">
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9ogYkgI3vq04YK700VVe1ng8bZ7RoDxgD-x41mcxR_7h6zzGEv2f333c&s">
+
+</div>
+
+<div class="photo">
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRqrhcxNBb37DaGP5dXL9mpCTrhs_l7QMO7jxct7m7_A&s">
+
+</div>
+
+</div>
+
+</section>
+<!-- =========================
+     LOVE TIMELINE SECTION
+========================== -->
+
+<section id="timeline">
+
+<h2 class="title">
+💖 Our Journey Together
+</h2>
+
+<style>
+
+.timeline{
+
+max-width:900px;
+
+margin:auto;
+
+position:relative;
+
+}
+
+.timeline::before{
+
+content:"";
+
+position:absolute;
+
+left:50%;
+
+top:0;
+
+width:4px;
+
+height:100%;
+
+background:#ff6aa2;
+
+transform:translateX(-50%);
+
+}
+
+.box{
+
+width:45%;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(10px);
+
+padding:25px;
+
+border-radius:18px;
+
+margin:35px 0;
+
+box-shadow:0 10px 25px rgba(0,0,0,.3);
+
+}
+
+.left{
+
+margin-right:auto;
+
+}
+
+.right{
+
+margin-left:auto;
+
+}
+
+.box h3{
+
+color:#ffd1e6;
+
+margin-bottom:10px;
+
+}
+
+.box p{
+
+line-height:1.8;
+
+font-size:16px;
+
+}
+
+@media(max-width:768px){
+
+.timeline::before{
+
+left:15px;
+
+}
+
+.box{
+
+width:calc(100% - 40px);
+
+margin-left:40px;
+
+}
+
+.right{
+
+margin-left:40px;
+
+}
+
+}
+
+</style>
+
+<div class="timeline">
+
+<div class="box left">
+
+<h3>🌸 The First Meeting</h3>
+
+<p>
+
+The day we met became one of the most beautiful chapters of my life.
+Little did we know that this meeting would turn into countless unforgettable memories.
+
+</p>
+
+</div>
+
+<div class="box right">
+
+<h3>😊 Endless Conversations</h3>
+
+<p>
+
+From random talks to late-night chats...
+every conversation made our bond stronger and stronger.
+
+</p>
+
+</div>
+
+<div class="box left">
+
+<h3>📸 Beautiful Memories</h3>
+
+<p>
+
+Every picture,
+every laugh,
+every trip,
+every smile...
+became a memory worth keeping forever.
+
+</p>
+
+</div>
+
+<div class="box right">
+
+<h3>❤️ Today</h3>
+
+<p>
+
+Today we celebrate another beautiful milestone.
+Thank you for always being by my side.
+
+Happy Anniversary ❤️
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =========================
+     LOVE LETTER
+========================== -->
+
+<section>
+
+<h2 class="title">
+💌 A Letter For You
+</h2>
+
+<style>
+
+.letter{
+
+max-width:900px;
+
+margin:auto;
+
+padding:45px;
+
+background:rgba(255,255,255,.08);
+
+border-radius:25px;
+
+backdrop-filter:blur(15px);
+
+line-height:2;
+
+font-size:18px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.35);
+
+}
+
+.letter span{
+
+color:#ff7eb8;
+
+font-weight:bold;
+
+font-size:22px;
+
+}
+
+</style>
+
+<div class="letter">
+
+<p>
+
+<span>My Dear ❤️</span>
+
+<br><br>
+
+Thank you for being the reason behind my smile.
+
+Thank you for standing beside me during every happy and difficult moment.
+
+Life feels more meaningful because you're a part of it.
+
+I don't know what the future holds,
+
+but I know one thing—
+
+I want every beautiful memory to include you.
+
+Happy Anniversary.
+
+May we continue creating countless memories together.
+
+❤️ Forever & Always ❤️
+
+</p>
+
+</div>
+
+</section>
+
+<!-- =========================
+     SURPRISE BUTTON
+========================== -->
+
+<section style="text-align:center;">
+
+<h2 class="title">
+
+🎁 A Little Surprise
+
+</h2>
+
+<button class="btn" id="surpriseBtn">
+
+Click Me ❤️
+
+</button>
+
+<div id="surpriseText"
+
+style="margin-top:30px;font-size:28px;font-weight:bold;color:#ffd6e7;display:none;">
+
+✨ You Are My Favorite Person In The Whole World ❤️ ✨
+
+</div>
+
+</section>
+<!-- =========================
+     MUSIC SECTION
+========================= -->
+
+<section style="text-align:center;">
+
+<h2 class="title">🎵 Our Song</h2>
+
+<p style="margin-bottom:25px;">
+Add your favorite song by replacing
+<b>music.mp3</b> with your own file.
+</p>
+
+<audio id="music" loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<button class="btn" id="musicBtn">
+▶ Play Music
+</button>
+
+</section>
+
+<style>
+
+.petal{
+
+position:fixed;
+
+top:-40px;
+
+font-size:24px;
+
+pointer-events:none;
+
+animation:fall linear forwards;
+
+z-index:999;
+
+}
+
+@keyframes fall{
+
+0%{
+
+transform:translateY(-50px) rotate(0deg);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(110vh) rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+</style>
+
+<script>
+
+/* Typing Animation */
+
+const text="❤️ Happy Anniversary ❤️";
+
+let i=0;
+
+function typing(){
+
+if(i<text.length){
+
+document.getElementById("typing").innerHTML+=text.charAt(i);
+
+i++;
+
+setTimeout(typing,120);
+
+}
+
+}
+
+typing();
+
+
+/* Floating Hearts */
+
+const hearts=document.getElementById("hearts");
+
+for(let i=0;i<40;i++){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤";
+
+heart.style.left=Math.random()*100+"%";
+
+heart.style.animationDuration=(5+Math.random()*6)+"s";
+
+heart.style.fontSize=(18+Math.random()*25)+"px";
+
+heart.style.animationDelay=Math.random()*5+"s";
+
+hearts.appendChild(heart);
+
+}
+
+
+/* Surprise Button */
+
+document.getElementById("surpriseBtn").onclick=function(){
+
+document.getElementById("surpriseText").style.display="block";
+
+for(let i=0;i<40;i++){
+
+createPetal();
+
+}
+
+};
+
+
+/* Music */
+
+const music=document.getElementById("music");
+
+const musicBtn=document.getElementById("musicBtn");
+
+let playing=false;
+
+musicBtn.onclick=function(){
+
+if(!playing){
+
+music.play();
+
+musicBtn.innerHTML="⏸ Pause Music";
+
+playing=true;
+
+}
+
+else{
+
+music.pause();
+
+musicBtn.innerHTML="▶ Play Music";
+
+playing=false;
+
+}
+
+};
+
+
+/* Falling Rose Petals */
+
+function createPetal(){
+
+let petal=document.createElement("div");
+
+petal.className="petal";
+
+petal.innerHTML="🌹";
+
+petal.style.left=Math.random()*100+"vw";
+
+petal.style.animationDuration=(4+Math.random()*4)+"s";
+
+document.body.appendChild(petal);
+
+setTimeout(()=>{
+
+petal.remove();
+
+},8000);
+
+}
+
+setInterval(createPetal,700);
+/* ==========================
+   FIREWORKS EFFECT
+========================== */
+
+function firework(){
+
+for(let i=0;i<30;i++){
+
+let spark=document.createElement("div");
+
+spark.style.position="fixed";
+spark.style.left=(window.innerWidth/2)+"px";
+spark.style.top=(window.innerHeight/2)+"px";
+spark.style.width="8px";
+spark.style.height="8px";
+spark.style.borderRadius="50%";
+spark.style.background=`hsl(${Math.random()*360},100%,70%)`;
+spark.style.pointerEvents="none";
+spark.style.zIndex="9999";
+
+document.body.appendChild(spark);
+
+let angle=Math.random()*Math.PI*2;
+let distance=80+Math.random()*180;
+
+spark.animate([
+
+{
+transform:"translate(0,0) scale(1)",
+opacity:1
+},
+
+{
+transform:`translate(${Math.cos(angle)*distance}px,${Math.sin(angle)*distance}px) scale(0)`,
+opacity:0
+}
+
+],{
+
+duration:1200,
+easing:"ease-out"
+
+});
+
+setTimeout(()=>{
+
+spark.remove();
+
+},1200);
+
+}
+
+}
+
+document.getElementById("surpriseBtn").addEventListener("click",firework);
+
+
+/* ==========================
+   CURSOR SPARKLE
+========================== */
+
+document.addEventListener("mousemove",function(e){
+
+let star=document.createElement("div");
+
+star.innerHTML="✨";
+
+star.style.position="fixed";
+
+star.style.left=e.clientX+"px";
+
+star.style.top=e.clientY+"px";
+
+star.style.pointerEvents="none";
+
+star.style.fontSize="14px";
+
+star.style.zIndex="9999";
+
+document.body.appendChild(star);
+
+star.animate([
+
+{
+opacity:1,
+transform:"translateY(0px)"
+},
+
+{
+opacity:0,
+transform:"translateY(-30px)"
+}
+
+],{
+
+duration:800
+
+});
+
+setTimeout(()=>{
+
+star.remove();
+
+},800);
+
+});
+
+
+</script>
+
+<footer style="background:#111;padding:40px;text-align:center;">
+
+<h2 style="margin-bottom:15px;">
+
+❤️ Happy Anniversary ❤️
+
+</h2>
+
+<p>
+
+Thank you for being the most beautiful part of my life.
+
+</p>
+
+<br>
+
+<p style="color:#bbb;">
+
+Made with ❤️ Just For You | @code.by_Rahul Sirohi
+
+</p>
+
+</footer>
+
+</body>
+</html>
